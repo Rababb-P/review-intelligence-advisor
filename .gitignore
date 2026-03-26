@@ -1,0 +1,27 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Data (keep structure, ignore generated files)
+data/*.json
+data/chroma_db/
+
+# Models (too large for git)
+models/
+
+# Results (regeneratable)
+results/*.png
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
